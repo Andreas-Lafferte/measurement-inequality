@@ -1,0 +1,170 @@
+---
+title: "School-to-Work Linkages, Educational Mismatches, and Labor Market Outcomes"
+subtitle: "Bol, Ciocca Eller, Van de Werfhorst & DiPrete (2019), American Sociological Review 84(2)"
+date: 12-18-2026
+date-format: "MMMM D, YYYY"
+author:
+  - name: Andreas Laffert Tamayo
+lang: en
+format:
+  revealjs:
+    theme: [default, edumer.scss]
+    title-slide-attributes:
+      data-background-color: "#523870"
+      data-notes: "Today I'm presenting Bol and colleagues' 2019 paper, titled “School-to-Work Linkages, Educational Mismatches, and Labor Market Outcomes”. It's a good example of the measure we saw in the course, the Mutual Information index, used not only to describe segregation but as an explanatory variable."
+    width: 1600
+    height: 900
+    margin: 0.05
+    transition: slide
+    transition-speed: slow
+    link-external-newwindow: true
+    auto-stretch: false
+    html-math-method: mathjax
+execute:
+  echo: false
+---
+
+## Does a degree with a clear path to a job pay off? {style="font-size: 0.82em;"}
+
+:::: {.columns}
+
+::: {.column width="49%"}
+
+[Problem]{.subtitulo}
+
+Workers whose job matches their education earn more. Comparative research explains country differences with one label per country: Germany "vocational", the US "general".
+
+[Puzzle]{.subtitulo}
+
+Within one country, degrees differ: medicine leads almost everyone to one job, business almost anywhere. Does the value of a match depend on **how strongly the degree is linked to jobs**?
+
+[Hypotheses]{.subtitulo}
+
+- **H1** Matching education and job pays more
+- **H2** Strong credential-job linkage pays more
+- **H3** Linkage × match: the premium for a match depends on how strongly the credential is linked to the labor market
+- **H4** Strongest where education is occupation-specific: DE&nbsp;>&nbsp;FR&nbsp;>&nbsp;US
+
+:::
+
+::: {.column width="51%"}
+
+[Design]{.subtitulo}
+
+```{=html}
+<svg width="100%" viewBox="0 0 816 640" role="img" aria-label="Design: labor force surveys give each worker a credential, level by field of study; credentials crossed with 90 occupations give a contingency table per country; from that table come linkage, a property of the credential, and match, a property of the worker; both enter regressions of log earnings and unemployment" style="font-family: 'Atkinson Hyperlegible', Helvetica, Arial, sans-serif;">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8f6db6"/></marker></defs>
+  <g fill="none" stroke="#8f6db6" stroke-width="2">
+    <path d="M408 84V112" marker-end="url(#ar)"/><path d="M408 200V228" marker-end="url(#ar)"/>
+    <path d="M408 316V336H198V362" marker-end="url(#ar)"/><path d="M408 336H618V362" marker-end="url(#ar)"/>
+    <path d="M198 476V496H408V520" marker-end="url(#ar)"/><path d="M618 476V496H408"/>
+  </g>
+  <g fill="#f6f2fa" stroke="#8f6db6" stroke-width="2">
+    <rect x="2" y="2" width="812" height="82" rx="8"/><rect x="2" y="116" width="812" height="84" rx="8"/>
+    <rect x="2" y="232" width="812" height="84" rx="8"/>
+    <rect x="2" y="366" width="392" height="110" rx="8" fill="#dff5f5" stroke="#00b5b5" stroke-width="3"/>
+    <rect x="422" y="366" width="392" height="110" rx="8"/><rect x="2" y="524" width="812" height="112" rx="8"/>
+  </g>
+  <g font-size="25" font-weight="700" fill="#523870">
+    <text x="24" y="36">Labor force surveys, FR · DE · US</text>
+    <text x="24" y="150">Credential g = level × field of study</text>
+    <text x="24" y="266">Contingency table: credentials × 90 occupations</text>
+    <text x="20" y="400">Linkage L (credential)</text><text x="440" y="400">Match (worker)</text>
+    <text x="24" y="558">Regressions on individual workers</text>
+  </g>
+  <g font-size="23" fill="#272828">
+    <text x="24" y="68">~430,000 workers: degree level, field of study, occupation</text>
+    <text x="24" y="182">e.g. apprenticeship in health; university degree in law</text>
+    <text x="24" y="298">one per country; cell = workers with credential g in job j</text>
+    <text x="20" y="432">how concentrated g’s graduates</text><text x="20" y="460">are in few occupations</text>
+    <text x="440" y="432">in 1 of the 2 jobs where g is most</text><text x="440" y="460">over-represented (vs. same level)</text>
+    <text x="24" y="590">log earnings ~ L + Match + L × Match; unemployment ~ L</text>
+    <text x="24" y="620">within country across fields, and same field across countries</text>
+  </g>
+</svg>
+```
+
+:::
+
+::::
+
+::: {.notes}
+The topic is how what people study relates to the jobs they get and what that means for labor market outcomes, such as earnings. We know that workers whose job matches their education earn more than people with the same education working elsewhere. Comparative research usually explains country differences with a single label per country: Germany is "vocational"; the US is "general".
+
+The puzzle is that this label is too general. Within one country, degrees differ a lot in how clearly they lead to a job: almost everyone who studies medicine becomes a doctor, while business graduates end up almost anywhere. So the question is: does the value of a match depend on how strongly a degree is linked to specific jobs in structural terms?
+
+The hypotheses follow from human capital and closure theory. H1 says that matching your education with your job pays more. H2 posits that a strong structural linkage between credentials and jobs also yields higher pay. H3, the heart of the paper, is their interaction: the wage premium for a match depends on how strongly your credential is linked to the labor market. And H4 says that all of this is strongest where education is most occupation-specific, so Germany, then France, then the US.
+
+Now the design. They use labor force surveys from the three countries, about four hundred and thirty thousand workers, each reporting their degree level, field of study, and current occupation. A credential is a degree level combined with a field. Crossing credentials with 90 occupations gives one contingency table per country. From this one table, they build two measures. Linkage is a credential structural measure: how concentrated its graduates are; I explain it next. Match belongs to the worker: you are matched if you work in one of the two occupations in which your credential is most overrepresented relative to others at your educational level. Then they regress log earnings on linkage, match, and their interaction.
+:::
+
+## Linkage strength = local Mutual Information {style="font-size: 0.82em;"}
+
+:::: {.columns}
+
+::: {.column width="56%"}
+
+$$
+L_g = \sum_j p(j \mid g)\,\log\!\left(\frac{p(j \mid g)}{p(j)}\right)
+$$
+
+- **p** = probability (a share), **j** = an occupation, **g** = a credential
+- **p(j|g)**: probability of working in job j if you hold credential g
+- **p(j)**: probability that any worker is in job j
+- **0** = graduates spread like the whole workforce; **high** = concentrated in jobs that are rare overall
+
+::: {.cuadro style="background-color: #f6f2fa;"}
+[In the course: linkage is segregation]{.subtitulo}
+
+| | Groups | Units |
+|---|---|---|
+| Course | ethnic groups | neighborhoods |
+| Course | women, men | fields of study |
+| Bol et al. | credentials | occupations |
+
+$$
+\underbrace{H(Occ)}_{\text{total}} = \underbrace{H(Occ \mid Cred)}_{\text{within}} + \underbrace{I(Occ, Cred)}_{\text{between}}
+$$
+
+**One step further:** $I(Occ, Cred) = M = \sum_g p_g L_g$, one segregation score per credential.
+
+**New:** segregation explains individual earnings.
+:::
+
+:::
+
+::: {.column width="44%"}
+
+::: {.r-stack}
+
+::: {.fragment .fade-out fragment-index=1}
+![](imagenes/fig1.png){fig-alt="Figure 1 of Bol et al. 2019: linkage strength by field and education level in the USA, France and Germany" style="height: 700px; max-width: 100%; max-height: none;"}
+
+::: {.centrar style="font-size: 0.8em;"}
+Fig. 1. High: health, law, vet, teaching. Low: business, arts, personal services.
+:::
+:::
+
+::: {.fragment .fade-in fragment-index=1}
+![](imagenes/fig2a.png){fig-alt="Figure 2a of Bol et al. 2019: wage gap between matched and unmatched workers by linkage strength, secondary degrees; flat in France, rising in Germany" style="width: 100%; max-width: 100%; max-height: none;"}
+
+::: {.centrar style="font-size: 0.8em;"}
+Fig. 2a. Wage gap matched − unmatched, upper-secondary. Germany: −7% at low linkage, +9% at +1 SD. France: flat.
+:::
+:::
+
+:::
+
+:::
+
+::::
+
+::: {.notes}
+Linkage strength is the local term of the Mutual Information index. In words: p is a probability, or a share; j is an occupation; g is a credential. So p of j given g is the probability of working in occupation j if you hold credential g; for instance, the share of nursing graduates who work as nurses. And p of j is the probability that any worker is in that occupation. The ratio says how over-represented the credential is in each job, and linkage is the average log of that ratio, weighted by where graduates actually work. Zero means graduates are spread like the whole workforce, so the degree tells us nothing about the job; high values mean they are concentrated in jobs that are rare overall. In the course, entropy was the expected surprise: averaged over all credentials, linkage is how much knowing someone's degree reduces our surprise about their occupation.
+
+Figure 1 shows that health, law, veterinary science, and teaching are strongly linked; business, arts, and personal services are weakly linked; and Germany is the most linked country overall.
+
+[CLICK] Figure 2 is the key result. It shows the wage gap between matched and unmatched workers with upper-secondary degrees, along linkage. In France, the line is flat around zero. In Germany, it rises steeply: at low linkage, matched workers earn about 7% less than unmatched ones; at high linkage, about 9% more. So strong linkage creates winners and losers within the same credential.
+
+Connecting this measure with the course: linkage is segregation. In the course, we asked whether ethnic groups are concentrated in different neighborhoods, or women and men in different fields of study. Here we ask whether graduates of different credentials are concentrated in different occupations. Medicine graduates are highly segregated into a few jobs; business graduates are spread much more like everyone else. Because there are many groups, not just two, the authors use mutual information, the "between" part of entropy: how much knowing someone's credential tells us about their occupation. They then go one step further and split it into one score per credential, which is its linkage strength. What is new is that segregation stops being only a description of a population and becomes a variable that explains individual earnings.
+:::
