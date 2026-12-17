@@ -236,11 +236,6 @@ L_g = \sum_j p(j \mid g)\,\log\!\left(\frac{p(j \mid g)}{p(j)}\right)
 <td>neighborhoods</td>
 </tr>
 <tr class="even">
-<td>Course</td>
-<td>women, men</td>
-<td>fields of study</td>
-</tr>
-<tr class="odd">
 <td>Bol et al.</td>
 <td>credentials</td>
 <td>occupations</td>
@@ -250,7 +245,7 @@ L_g = \sum_j p(j \mid g)\,\log\!\left(\frac{p(j \mid g)}{p(j)}\right)
 <p><span class="math display">\[
 \underbrace{H(Occ)}_{\text{total}} = \underbrace{H(Occ \mid Cred)}_{\text{within}} + \underbrace{I(Occ, Cred)}_{\text{between}}
 \]</span></p>
-<p><strong>One step further:</strong> <span class="math inline">\(I(Occ, Cred) = M = \sum_g p_g L_g\)</span>, one segregation score per credential.</p>
+<p><strong>One step further:</strong> <span class="math inline">\(I(Occ, Cred) = M = \sum_g p_g L_g\)</span>, one score per credential</p>
 <p><strong>New:</strong> segregation explains individual earnings.</p>
 </div>
 </div><div class="column" style="width:44%;">
@@ -270,10 +265,10 @@ L_g = \sum_j p(j \mid g)\,\log\!\left(\frac{p(j \mid g)}{p(j)}\right)
 </div>
 </div></div>
 <aside class="notes">
-<p>Linkage strength is the local term of the Mutual Information index. In words: p is a probability, or a share; j is an occupation; g is a credential. So p of j given g is the probability of working in occupation j if you hold credential g; for instance, the share of nursing graduates who work as nurses. And p of j is the probability that any worker is in that occupation. The ratio says how over-represented the credential is in each job, and linkage is the average log of that ratio, weighted by where graduates actually work. Zero means graduates are spread like the whole workforce, so the degree tells us nothing about the job; high values mean they are concentrated in jobs that are rare overall. In the course, entropy was the expected surprise: averaged over all credentials, linkage is how much knowing someone’s degree reduces our surprise about their occupation.</p>
+<p>Linkage strength is the local term of the Mutual Information index. In words: p is a probability, or a share; j is an occupation; g is a credential. So p of j given g is the probability of working in occupation j if you hold credential g; for instance, the share of nursing graduates who work as nurses. And p of j is the probability that any worker is in that occupation. The ratio says how over-represented the credential is in each job, and linkage is the average log of that ratio, weighted by where graduates actually work. Zero means graduates are spread like the whole workforce, so the degree tells us nothing about the job; high values mean they are concentrated in jobs that are rare overall.</p>
 <p>Figure 1 shows that health, law, veterinary science, and teaching are strongly linked; business, arts, and personal services are weakly linked; and Germany is the most linked country overall.</p>
 <p>[CLICK] Figure 2 is the key result. It shows the wage gap between matched and unmatched workers with upper-secondary degrees, along linkage. In France, the line is flat around zero. In Germany, it rises steeply: at low linkage, matched workers earn about 7% less than unmatched ones; at high linkage, about 9% more. So strong linkage creates winners and losers within the same credential.</p>
-<p>Connecting this measure with the course: linkage is segregation. In the course, we asked whether ethnic groups are concentrated in different neighborhoods, or women and men in different fields of study. Here we ask whether graduates of different credentials are concentrated in different occupations. Medicine graduates are highly segregated into a few jobs; business graduates are spread much more like everyone else. Because there are many groups, not just two, the authors use mutual information, the “between” part of entropy: how much knowing someone’s credential tells us about their occupation. They then go one step further and split it into one score per credential, which is its linkage strength. What is new is that segregation stops being only a description of a population and becomes a variable that explains individual earnings.</p>
+<p>Connecting this measure with the course: linkage is segregation. In the course, we asked whether ethnic groups are concentrated in different neighborhoods, or women and men in different fields of study. Here we ask whether graduates of different credentials are concentrated in different occupations. Medicine graduates are highly segregated into a few jobs; business graduates are spread much more like everyone else. Because there are many groups, not just two, the authors use mutual information, the “between” part of entropy: how much knowing someone’s credential reduces our surprise about their occupation. They then go one step further and split it into one score per credential, which is its linkage strength. What is new is that segregation stops being only a description of a population and becomes a variable that explains individual earnings.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
